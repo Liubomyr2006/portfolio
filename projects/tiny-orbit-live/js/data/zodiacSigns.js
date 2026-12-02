@@ -1,0 +1,29 @@
+export const zodiacSigns = [
+  { symbol: "♈", dates: ["21 березня – 19 квітня", "Mar 21 – Apr 19"], names: ["Овен", "Aries"], constellations: ["Овен", "Aries"], facts: ["Овен — невелике сузір’я Північної півкулі. Найяскравіша його зоря, Гамаль, є помаранчевим гігантом.", "Aries is a small northern constellation. Its brightest star, Hamal, is an orange giant."] },
+  { symbol: "♉", dates: ["20 квітня – 20 травня", "Apr 20 – May 20"], names: ["Телець", "Taurus"], constellations: ["Телець", "Taurus"], facts: ["У Тельці сяють зоряне скупчення Плеяди та яскравий червонуватий Альдебаран.", "Taurus is home to the Pleiades star cluster and bright orange Aldebaran."] },
+  { symbol: "♊", dates: ["21 травня – 20 червня", "May 21 – Jun 20"], names: ["Близнюки", "Gemini"], constellations: ["Близнюки", "Gemini"], facts: ["Дві помітні зорі сузір’я — Кастор і Поллукс. Насправді це складні системи з кількох зір.", "Its two standout stars, Castor and Pollux, are each multiple-star systems."] },
+  { symbol: "♋", dates: ["21 червня – 22 липня", "Jun 21 – Jul 22"], names: ["Рак", "Cancer"], constellations: ["Рак", "Cancer"], facts: ["Рак — тьмяне зодіакальне сузір’я, у якому розташоване зоряне скупчення Ясла.", "Cancer is a faint zodiac constellation containing the Beehive Cluster."] },
+  { symbol: "♌", dates: ["23 липня – 22 серпня", "Jul 23 – Aug 22"], names: ["Лев", "Leo"], constellations: ["Лев", "Leo"], facts: ["Яскрава зоря Регул позначає серце Лева. Лев добре помітний на весняному небі Північної півкулі.", "Bright Regulus marks the Lion's heart. Leo is prominent in the Northern Hemisphere's spring sky."] },
+  { symbol: "♍", dates: ["23 серпня – 22 вересня", "Aug 23 – Sep 22"], names: ["Діва", "Virgo"], constellations: ["Діва", "Virgo"], facts: ["Діва — одне з найбільших сузір’їв. У його межах лежить скупчення галактик Діви.", "Virgo is one of the largest constellations and contains the Virgo Cluster of galaxies."] },
+  { symbol: "♎", dates: ["23 вересня – 22 жовтня", "Sep 23 – Oct 22"], names: ["Терези", "Libra"], constellations: ["Терези", "Libra"], facts: ["Терези — єдине зодіакальне сузір’я, назване на честь неживого предмета, а не тварини чи персонажа.", "Libra is the only zodiac constellation named for an inanimate object rather than a creature or person."] },
+  { symbol: "♏", dates: ["23 жовтня – 21 листопада", "Oct 23 – Nov 21"], names: ["Скорпіон", "Scorpio"], constellations: ["Скорпіон", "Scorpius"], facts: ["Вигнутий ланцюжок зір Скорпіона завершується Шау́лою. Поруч із сузір’ям проходить смуга Чумацького Шляху.", "Scorpius's curved tail ends at Shaula, with the bright band of the Milky Way nearby."] },
+  { symbol: "♐", dates: ["22 листопада – 21 грудня", "Nov 22 – Dec 21"], names: ["Стрілець", "Sagittarius"], constellations: ["Стрілець", "Sagittarius"], facts: ["У напрямку Стрільця лежить центр Чумацького Шляху. Його зорі утворюють відомий астеризм «Чайник».", "The Milky Way's center lies in Sagittarius, whose stars form the familiar Teapot asterism."] },
+  { symbol: "♑", dates: ["22 грудня – 19 січня", "Dec 22 – Jan 19"], names: ["Козоріг", "Capricorn"], constellations: ["Козоріг", "Capricornus"], facts: ["Козоріг — одне з найдавніше відомих сузір’їв. Його тьмяні зорі утворюють широку трикутну форму.", "Capricornus is one of the oldest known constellations; its faint stars make a broad triangular shape."] },
+  { symbol: "♒", dates: ["20 січня – 18 лютого", "Jan 20 – Feb 18"], names: ["Водолій", "Aquarius"], constellations: ["Водолій", "Aquarius"], facts: ["Водолій — велике, але тьмяне сузір’я. У ньому розташовані кулясте скупчення M2 та туманність Сатурн.", "Aquarius is a large but faint constellation, home to the globular cluster M2 and the Saturn Nebula."] },
+  { symbol: "♓", dates: ["19 лютого – 20 березня", "Feb 19 – Mar 20"], names: ["Риби", "Pisces"], constellations: ["Риби", "Pisces"], facts: ["Риби — велике сузір’я з тьмяними зорями. Весняне рівнодення зараз розташоване в його межах.", "Pisces is a large constellation of faint stars. The March equinox currently lies within its boundaries."] }
+];
+
+export const starPatterns = [
+  { stars: [[12, 29], [36, 23], [61, 40], [84, 33]], lines: [[0, 1], [1, 2], [2, 3]] },
+  { stars: [[16, 29], [38, 49], [63, 56], [78, 37], [89, 20], [23, 24], [29, 19], [34, 24]], lines: [[0, 1], [1, 2], [2, 3], [3, 4], [1, 5], [5, 6], [6, 7]] },
+  { stars: [[24, 20], [46, 39], [27, 60], [69, 20], [48, 39], [72, 61]], lines: [[0, 1], [1, 2], [3, 4], [4, 5], [1, 4]] },
+  { stars: [[20, 20], [42, 33], [62, 18], [77, 42], [58, 60], [34, 54]], lines: [[0, 1], [1, 2], [1, 3], [3, 4], [1, 5]] },
+  { stars: [[14, 54], [30, 39], [43, 24], [54, 15], [61, 31], [47, 42], [63, 54], [81, 47], [74, 67]], lines: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 2], [5, 6], [6, 7], [7, 8]] },
+  { stars: [[14, 52], [35, 35], [52, 48], [63, 26], [78, 18], [84, 49], [63, 66]], lines: [[0, 1], [1, 2], [2, 3], [3, 4], [3, 5], [2, 6]] },
+  { stars: [[22, 28], [44, 18], [66, 27], [78, 51], [57, 64], [34, 57]], lines: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 0]] },
+  { stars: [[17, 63], [32, 46], [46, 25], [60, 17], [69, 36], [79, 54], [62, 63], [46, 56], [35, 65]], lines: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8]] },
+  { stars: [[20, 34], [34, 47], [52, 39], [68, 52], [81, 38], [68, 24], [49, 27], [35, 20]], lines: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 2], [6, 7]] },
+  { stars: [[22, 22], [48, 17], [70, 30], [81, 54], [60, 68], [36, 62]], lines: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 0]] },
+  { stars: [[14, 31], [31, 23], [45, 37], [62, 28], [78, 38], [67, 55], [47, 60], [28, 52]], lines: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7]] },
+  { stars: [[15, 24], [35, 39], [56, 20], [75, 38], [84, 61], [56, 67], [35, 55], [18, 68]], lines: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 1]] }
+];

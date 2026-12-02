@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b10" />
+    <meta name="description" content="Tiny Orbit — an interactive solar system and night-sky field guide." />
+    <title>Tiny Orbit — LiboDar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="project-page">
+    <div class="noise" aria-hidden="true"></div>
+    <header class="nav-shell">
+      <nav class="nav container" aria-label="Project navigation">
+        <a class="brand" href="../index.html" aria-label="Back to portfolio">
+          <span class="brand-mark">LD</span>
+          <span>LiboDar</span>
+        </a>
+        <a class="back-link" href="../index.html#projects">← All projects</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="project-hero container">
+        <div class="project-hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Web project</p>
+          <h1>Tiny <span>Orbit</span></h1>
+          <p>
+            An interactive solar system and night-sky field guide that makes planets,
+            orbits and the surrounding night sky easy to explore.
+          </p>
+          <div class="project-actions">
+            <a class="button button-primary" href="https://github.com/Liubomyr2006/tiny-orbit" target="_blank" rel="noreferrer">Open on GitHub <span>↗</span></a>
+            <a class="button button-secondary" href="../index.html#projects">Back to portfolio</a>
+          </div>
+        </div>
+
+        <div class="project-demo orbit-preview" aria-label="Tiny Orbit visual preview">
+          <div class="demo-stars"></div>
+          <div class="mini-sun"></div>
+          <div class="mini-orbit orbit-earth"><span></span></div>
+          <div class="mini-orbit orbit-mars"><span></span></div>
+          <div class="mini-orbit orbit-outer"><span></span></div>
+        </div>
+      </section>
+
+      <section class="project-details container">
+        <div class="detail-block">
+          <p class="section-kicker">About the project</p>
+          <h2>A small window into the solar system.</h2>
+          <p>
+            Tiny Orbit is a lightweight educational web experience built around clear
+            visuals and simple interaction. It presents our solar system as an approachable
+            field guide rather than a technical astronomy tool.
+          </p>
+        </div>
+
+        <div class="detail-grid">
+          <article>
+            <span>01</span>
+            <h3>Visual exploration</h3>
+            <p>A compact visual model for discovering planets and their relationships within the solar system.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Responsive interface</h3>
+            <p>Designed to remain clear and usable across desktop and mobile screens.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Modern web stack</h3>
+            <p>Built with HTML, CSS and JavaScript, with no framework overhead.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="project-footer-cta container">
+        <div>
+          <p class="section-kicker">Source code</p>
+          <h2>Explore the code or fork the project.</h2>
+        </div>
+        <a class="button button-primary" href="https://github.com/Liubomyr2006/tiny-orbit" target="_blank" rel="noreferrer">GitHub repository <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <p>© <span id="year"></span> LiboDar</p>
+      <a href="../index.html">Back to portfolio ↑</a>
+    </footer>
+
+    <script src="../script.js"></script>
+  </body>
+</html>

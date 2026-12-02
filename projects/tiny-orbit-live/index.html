@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080b12">
+    <meta name="description" content="Інтерактивна мандрівка Сонячною системою та зоряним небом.">
+    <title>Tiny Orbit — мандрівка космосом</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="./js/app.js"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="../../index.html" aria-label="Back to portfolio">
+          <span class="brand-mark" aria-hidden="true"><span></span></span>
+          <span>tiny orbit</span>
+        </a>
+        <div class="topbar-note"><span class="status-dot"></span><span data-i18n="topNote">ПОЛЬОВИЙ ДОВІДНИК СОНЯЧНОЇ СИСТЕМИ</span></div>
+        <div class="topbar-actions">
+          <div class="language-switch" role="group" aria-label="Мова інтерфейсу" data-i18n-aria="languageLabel">
+            <button type="button" data-locale="uk" class="language-button is-active" aria-pressed="true">УКР</button>
+            <button type="button" data-locale="en" class="language-button" aria-pressed="false">ENG</button>
+          </div>
+          <a class="topbar-link" href="https://science.nasa.gov/solar-system/" target="_blank" rel="noreferrer">
+            <span data-i18n="nasaLink">Сонячна система NASA</span> <span aria-hidden="true">↗</span>
+          </a>
+          <a class="topbar-link" href="https://github.com/Liubomyr2006/tiny-orbit" target="_blank" rel="noreferrer">
+            GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="main-layout">
+        <section class="intro" aria-labelledby="page-title">
+          <p class="eyebrow"><span>01</span> / <span data-i18n="neighborhood">НАШ КОСМІЧНИЙ ДІМ</span></p>
+          <h1 id="page-title"><span data-i18n="heroLine1">Трохи космосу</span><br><span data-i18n="heroLine2">для <em>мандрів.</em></span></h1>
+          <p class="intro-copy" data-i18n="intro">Вісім планет, одна важлива зоря і безліч простору між ними. Обери світ і познайомся ближче.</p>
+
+          <!-- Keep a useful default planet in the markup for no-script and first paint. -->
+          <section class="planet-card" aria-live="polite" aria-atomic="true">
+            <div class="card-topline">
+              <span id="planet-category" class="planet-category">ЗОРЯ</span>
+              <span id="planet-number" class="planet-number">00</span>
+            </div>
+            <div class="planet-heading">
+              <span id="planet-symbol" class="planet-symbol sun-symbol" aria-hidden="true">☼</span>
+              <h2 id="planet-name">Сонце</h2>
+            </div>
+            <p id="planet-description" class="planet-description">Зоря в центрі нашої системи. Її тяжіння утримує планети на орбітах, а світло долітає до Землі приблизно за вісім хвилин.</p>
+            <div class="planet-stats">
+              <div><span class="stat-label" data-i18n="fromSun">ВІДСТАНЬ ВІД СОНЦЯ</span><strong id="planet-distance">—</strong></div>
+              <div><span class="stat-label" data-i18n="orbitalYear">ОРБІТАЛЬНИЙ ПЕРІОД</span><strong id="planet-year">—</strong></div>
+              <div><span class="stat-label" data-i18n="moons">СУПУТНИКИ</span><strong id="planet-moons">—</strong></div>
+            </div>
+            <div class="card-footer">
+              <span id="planet-order">У ЦЕНТРІ ВСЬОГО</span>
+              <div class="card-arrows">
+                <button id="previous-planet" class="arrow-button" type="button" aria-label="Попередня планета" data-i18n-aria="previousPlanet">←</button>
+                <button id="next-planet" class="arrow-button" type="button" aria-label="Наступна планета" data-i18n-aria="nextPlanet">→</button>
+              </div>
+            </div>
+          </section>
+
+          <p class="hint"><span class="hint-icon" aria-hidden="true">↗</span> <span data-i18n="planetHint">Обери планету, щоб дослідити її орбіту</span></p>
+        </section>
+
+        <section class="explorer" aria-label="Інтерактивна Сонячна система" data-i18n-aria="solarSystem">
+          <div class="scene-heading">
+            <span data-i18n="solarSystemTitle">СОНЯЧНА СИСТЕМА</span>
+            <span class="scene-scale"><i></i><span data-i18n="notToScale">МАСШТАБ УМОВНИЙ</span></span>
+          </div>
+          <div class="space-scene" id="space-scene">
+            <div class="starfield" aria-hidden="true"></div>
+            <div class="solar-system" aria-label="Сонце і вісім планет" data-i18n-aria="solarBodies">
+              <button class="sun" type="button" data-planet="sun" aria-label="Дізнатися про Сонце" aria-pressed="true"><span></span></button>
+              <div class="orbit orbit-mercury"><div class="orbit-track"><button class="body body-mercury" type="button" data-planet="mercury" aria-label="Дізнатися про Меркурій" aria-pressed="false"></button></div></div>
+              <div class="orbit orbit-venus"><div class="orbit-track"><button class="body body-venus" type="button" data-planet="venus" aria-label="Дізнатися про Венеру" aria-pressed="false"></button></div></div>
+              <div class="orbit orbit-earth"><div class="orbit-track"><button class="body body-earth" type="button" data-planet="earth" aria-label="Дізнатися про Землю" aria-pressed="false"></button></div></div>
+              <div class="orbit orbit-mars"><div class="orbit-track"><button class="body body-mars" type="button" data-planet="mars" aria-label="Дізнатися про Марс" aria-pressed="false"></button></div></div>
+              <div class="orbit orbit-jupiter"><div class="orbit-track"><button class="body body-jupiter" type="button" data-planet="jupiter" aria-label="Дізнатися про Юпітер" aria-pressed="false"></button></div></div>
+              <div class="orbit orbit-saturn"><div class="orbit-track"><button class="body body-saturn" type="button" data-planet="saturn" aria-label="Дізнатися про Сатурн" aria-pressed="false"><span></span></button></div></div>
+              <div class="orbit orbit-uranus"><div class="orbit-track"><button class="body body-uranus" type="button" data-planet="uranus" aria-label="Дізнатися про Уран" aria-pressed="false"></button></div></div>
+              <div class="orbit orbit-neptune"><div class="orbit-track"><button class="body body-neptune" type="button" data-planet="neptune" aria-label="Дізнатися про Нептун" aria-pressed="false"></button></div></div>
+            </div>
+            <div class="scene-caption"><span data-i18n="orbitalView">ВИГЛЯД З ОРБІТИ</span><span data-i18n="milkyWay">ЧУМАЦЬКИЙ ШЛЯХ · 001</span></div>
+          </div>
+          <nav class="planet-nav" aria-label="Обрати планету" data-i18n-aria="choosePlanet">
+            <button type="button" data-planet="sun" class="planet-tab is-active" aria-pressed="true"><i class="tab-sun"></i><span>Сонце</span></button>
+            <button type="button" data-planet="mercury" class="planet-tab" aria-pressed="false"><i class="tab-mercury"></i><span>Меркурій</span></button>
+            <button type="button" data-planet="venus" class="planet-tab" aria-pressed="false"><i class="tab-venus"></i><span>Венера</span></button>
+            <button type="button" data-planet="earth" class="planet-tab" aria-pressed="false"><i class="tab-earth"></i><span>Земля</span></button>
+            <button type="button" data-planet="mars" class="planet-tab" aria-pressed="false"><i class="tab-mars"></i><span>Марс</span></button>
+            <button type="button" data-planet="jupiter" class="planet-tab" aria-pressed="false"><i class="tab-jupiter"></i><span>Юпітер</span></button>
+            <button type="button" data-planet="saturn" class="planet-tab" aria-pressed="false"><i class="tab-saturn"></i><span>Сатурн</span></button>
+            <button type="button" data-planet="uranus" class="planet-tab" aria-pressed="false"><i class="tab-uranus"></i><span>Уран</span></button>
+            <button type="button" data-planet="neptune" class="planet-tab" aria-pressed="false"><i class="tab-neptune"></i><span>Нептун</span></button>
+          </nav>
+          <div class="explorer-footer">
+            <span data-i18n="explorerFooter">НЕКВАПЛИВА МАНДРІВКА НАШИМ КОСМІЧНИМ ДВОРОМ</span>
+            <button id="motion-toggle" class="motion-button" type="button" aria-pressed="false"><span class="motion-icon" aria-hidden="true">Ⅱ</span><span data-i18n="pauseOrbits">Призупинити орбіти</span></button>
+          </div>
+        </section>
+      </main>
+
+      <section class="zodiac-section" aria-labelledby="zodiac-title">
+        <div class="zodiac-heading">
+          <div>
+            <p class="eyebrow"><span>02</span> / <span data-i18n="skySection">ЗОРЯНЕ НЕБО</span></p>
+            <h2 id="zodiac-title" data-i18n="zodiacTitle">Знаки зодіаку<br>та сузір’я</h2>
+          </div>
+          <p class="zodiac-intro" data-i18n="zodiacIntro">Дванадцять знайомих знаків і далекі зоряні візерунки, з якими вони пов’язані. Обери знак, щоб побачити його сузір’я.</p>
+        </div>
+        <!--Список знаків та діаграм робляться на основі одних і тих самих даних у файлі app.js -->
+        <div class="zodiac-layout">
+          <nav id="zodiac-grid" class="zodiac-grid" aria-label="Знаки зодіаку" data-i18n-aria="zodiacSigns"></nav>
+          <article id="constellation-card" class="constellation-card" aria-live="polite" aria-atomic="true"></article>
+        </div>
+        <p class="zodiac-note"><span aria-hidden="true">✳</span> <span data-i18n="zodiacNote">Знаки — це 12 рівних секторів екліптики в тропічній астрології, а сузір’я — реальні ділянки зоряного неба. Через прецесію їхні межі не збігаються; екліптика також проходить через Змієносця. Карта сузір’я схематична.</span></p>
+      </section>
+
+      <footer class="page-footer">
+        <span data-i18n="footerLeft">ДЛЯ ДОПИТЛИВИХ <span class="footer-star">✳</span></span>
+        <span class="footer-sources">
+          <span data-i18n="sourcesLabel">ДЖЕРЕЛА:</span>
+          <a href="https://science.nasa.gov/solar-system/planets/" target="_blank" rel="noreferrer">NASA</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://www.iau.org/public/themes/constellations/" target="_blank" rel="noreferrer">IAU</a>
+        </span>
+        <span data-i18n="footerRight">НЕ КВАПСЯ. КОСМОС НЕ КВАПИТЬСЯ.</span>
+      </footer>
+    </div>
+  </body>
+</html>
