@@ -174,9 +174,9 @@ button { font: inherit; }
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
 .about-copy { padding-top: 25px; }
 .about-copy p { margin: 0 0 20px; color: var(--muted); line-height: 1.75; font-size: 17px; }
-.education-card { margin-top: 28px; display: flex; align-items: center; gap: 14px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.02); padding: 12px 14px; box-shadow: 0 18px 50px rgba(0,0,0,.16); }
-.education-card img { width: 58px; height: 58px; object-fit: contain; border-radius: 10px; background: #fff; padding: 5px; }
-.education-card div { display: grid; gap: 4px; }
+.education-card { margin-top: 28px; display: flex; align-items: center; gap: 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.02); padding: 14px; box-shadow: 0 18px 50px rgba(0,0,0,.16); }
+.education-card img { display: block; flex: 0 0 42%; width: 42%; max-width: 240px; height: auto; object-fit: contain; border-radius: 8px; background: #fff; }
+.education-card div { display: grid; gap: 6px; }
 .education-card strong { font-size: 14px; }
 .education-card span { color: var(--muted); font-size: 12px; }
 .skill-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
